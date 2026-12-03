@@ -1,4 +1,3 @@
-
 {
   "expo": {
     "name": "museu-digital",
@@ -27,7 +26,8 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-font"
     ]
   }
 }
