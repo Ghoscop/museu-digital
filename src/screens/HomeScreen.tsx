@@ -34,7 +34,7 @@ const exhibitions = [
     title: 'Aprendizagem de Máquina',
     subtitle: 'Quando os dados ensinam as máquinas.',
     image:
-      'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900',
+      'https://3dot14.com.br/wp-content/uploads/2022/01/aprendizado-de-maquina-3dot14.png',
     icon: 'git-network-outline',
     color: '#6A9ED8',
   },
@@ -45,7 +45,7 @@ const exhibitions = [
     title: 'IA Generativa',
     subtitle: 'A inteligência que cria novas possibilidades.',
     image:
-      'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUWOzuKShHr_3XPZxgAzI8f0_zYr7KdqPAsHYTrm_9-PeZ_NisHO3yaI7R&s=10',
     icon: 'sparkles-outline',
     color: '#C7A7F5',
   },
@@ -56,7 +56,7 @@ const exhibitions = [
     title: 'Nuvem e Inteligência Artificial',
     subtitle: 'O poder computacional por trás da revolução.',
     image:
-      'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900',
+      'https://assets.dio.me/xmcfnlwMPtgsk6D76HbfD01G3nL1Rg6il30w-f9iZvU/f:webp/q:80/L2FydGljbGVzL2NvdmVyL2RmYjJhNmEwLTQzNjQtNDExOS1iOTJkLTdjZTU0NTZkMmMwNC5qcGc',
     icon: 'cloud-outline',
     color: '#72B8D8',
   },
@@ -67,7 +67,7 @@ const exhibitions = [
     title: 'Dispositivos Móveis Inteligentes',
     subtitle: 'A inteligência artificial na palma da mão.',
     image:
-      'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900',
+      'https://classic.exame.com/wp-content/uploads/2025/10/gpt-alucinacao.jpg',
     icon: 'phone-portrait-outline',
     color: '#7FC7B2',
   },
@@ -142,7 +142,7 @@ export default function HomeScreen() {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle="light-content" backgroundColor={COLORS.background} />
+      <StatusBar barStyle="light-content" />
 
       <ScrollView
         showsVerticalScrollIndicator={false}

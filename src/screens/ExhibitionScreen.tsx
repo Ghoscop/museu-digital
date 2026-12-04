@@ -35,11 +35,11 @@ const visualData: Record<
 > = {
   cloud: {
     image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9G-CszfHVNlscmPknhVY5tXGmwV5RoA_XLKL_57LM1Bnqp6Bt0cygwqMM&s=10",
     gallery: [
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800",
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800",
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+      "https://www.opservices.com.br/wp-content/uploads/2026/04/Beneficios-Cloud-Computing.jpg",
+      "https://midias-totvs.totvs.com/wp-content/uploads/2026/05/26154619/infografico-como-funciona-ia-em-cloud-1024x648.jpg.webp",
+      "https://www.opservices.com.br/wp-content/uploads/2026/04/Provedores-Cloud-Computing.jpg",
     ],
     introduction:
       "A computação em nuvem representa uma mudança importante na história da informática: recursos que antes dependiam de equipamentos locais passaram a ser oferecidos por meio da internet.",
@@ -75,11 +75,11 @@ const visualData: Record<
 
   mobile: {
     image:
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bNAVHSBw9LW6I0FrAhgA7rThCqTu4bee-eg7UXYikA&s=10",
     gallery: [
-      "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=800",
-      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800",
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800",
+      "https://hub.eztec.com.br/wp-content/uploads/2026/08/blog-saiba-os-5-passos-para-tornar-uma-casa-inteligente.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfmYvdx2p9UXhQ9J-dk16S6m1Hbq7qHbmoC5INgxon5v7KhyUerbjojkYR&s=10",
+      "https://t.ctcdn.com.br/Bneugb_uovaQhcc4Cq5knVtcKtc=/900x675/smart/i734806.jpeg",
     ],
     introduction:
       "Os dispositivos móveis passaram de ferramentas de comunicação para plataformas completas de acesso à informação, serviços, entretenimento e trabalho.",
@@ -115,11 +115,11 @@ const visualData: Record<
 
   "machine-learning": {
     image:
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200",
+      "https://3dot14.com.br/wp-content/uploads/2022/01/aprendizado-de-maquina-3dot14.png",
     gallery: [
-      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800",
-      "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800",
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+      "https://files.tecnoblog.net/wp-content/uploads/2024/09/como-funciona-o-machine-learning.png",
+      "https://substackcdn.com/image/fetch/$s_!gevs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cab4cd0-9870-4369-ba50-15b52e658cd2_892x577.png",
+      "https://static.wixstatic.com/media/4ca781_1240ba8eeb6f4af0998ca614dba05b41~mv2.jpg/v1/fill/w_2500,h_1599,al_c/4ca781_1240ba8eeb6f4af0998ca614dba05b41~mv2.jpg",
     ],
     introduction:
       "A aprendizagem de máquina, também conhecida como Machine Learning, é uma área da inteligência artificial que desenvolve sistemas capazes de identificar padrões a partir de dados.",
@@ -155,11 +155,11 @@ const visualData: Record<
 
   "generative-ai": {
     image:
-      "https://images.unsplash.com/photo-1676299081847-824916de030a?w=1200",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUWOzuKShHr_3XPZxgAzI8f0_zYr7KdqPAsHYTrm_9-PeZ_NisHO3yaI7R&s=10",
     gallery: [
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
-      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800",
+      "https://cdn-prod.senior.com.br/wp-content/uploads/2025/05/12155142/diferenca-ia-e-ia-generativa-853x480.png",
+      "https://iaeducacao.uniriotec.br/wp-content/uploads/sites/72/2025/10/arvore.png",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRADezGOUI6SUextWxsAclTD-fZMPHvzVAazQr7Y9yvgIeEJQyAz4l11db4&s=10",
     ],
     introduction:
       "A inteligência artificial generativa ganhou grande visibilidade ao permitir que sistemas produzam novos conteúdos, como textos, imagens, sons, vídeos e códigos.",
@@ -197,9 +197,9 @@ const visualData: Record<
     image:
       "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200",
     gallery: [
-      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800",
-      "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=800",
-      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+      "https://minutodaseguranca.blog.br/wp-content/uploads/2026/11/P189-Netskope-%E2%80%94-Infografico-interno.webp",
+      "https://minutodaseguranca.blog.br/wp-content/uploads/2026/11/P122-agentes-IA-imagem-interna-nova.webp",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJWgq2w9LPEluy8tUTlDSqEJA1pGywqZmZDhngdd8L28GAkOEFvf2d4g&s=10",
     ],
     introduction:
       "A segurança digital reúne práticas, tecnologias e processos utilizados para proteger dispositivos, redes, sistemas e informações contra ameaças digitais.",
@@ -286,7 +286,7 @@ export default function ExhibitionScreen({ route }: Props) {
 
   return (
     <View style={styles.screen}>
-      <StatusBar barStyle="light-content" backgroundColor="#080D18" />
+      <StatusBar barStyle="light-content" />
 
       <ScrollView
         showsVerticalScrollIndicator={false}
@@ -483,7 +483,7 @@ export default function ExhibitionScreen({ route }: Props) {
               <Image
                 source={{ uri: image }}
                 style={styles.galleryImage}
-                resizeMode="cover"
+                resizeMode="contain"
               />
               <Text style={styles.galleryCaption}>
                 {topic.title} • Registro visual {index + 1}
@@ -841,11 +841,11 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
 
-  galleryImage: {
-    width: "100%",
-    height: 205,
-    backgroundColor: "#17263B",
-  },
+galleryImage: {
+  width: "100%",
+  height: 320,
+  backgroundColor: "#17263B",
+},
 
   galleryCaption: {
     color: "#A7B1C0",
