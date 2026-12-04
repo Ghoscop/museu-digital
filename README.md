@@ -14,7 +14,6 @@ O projeto aborda cinco exposições temáticas:
 - Dispositivos Móveis Inteligentes;
 - Segurança da Informação e IA.
 
-Link do Backend (API) - https://github.com/matheusaraujo00727/museu-digital-api.git
 
 Além da apresentação dos conteúdos, o aplicativo possui recursos de navegação, histórico de interações e desafios relacionados aos temas das exposições.
 
