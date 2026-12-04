@@ -144,9 +144,10 @@ A branch `dev` é utilizada para desenvolvimento e implementação de novas func
 
 ## 9. Integrantes
 
-- [Nome completo do integrante 1]
-- [Nome completo do integrante 2]
-- [Nome completo do integrante 3]
+Heitor Ferreira
+Laryson Martins
+Matheus Araujo
+Natan Vasconcelos
 
 ## 10. Considerações finais
 
